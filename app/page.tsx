@@ -12,9 +12,8 @@ const mono = JetBrains_Mono({ subsets: ["latin"] });
 
 const links = {
   email: "sheraazdev@gmail.com",
-  linkedin: "https://www.linkedin.com/in/TODO", // TODO
-  github: "https://github.com/TODO", // TODO
-  medium: "https://medium.com/@TODO", // TODO
+  linkedin: "https://www.linkedin.com/in/abubakar-sheraz-350085222/", // TODO
+  github: "https://github.com/AbuBakarSheraz", // TODO
 };
 
 // A few small custom styles (animations and the photo fade) that Tailwind can't do without config.
