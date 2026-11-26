@@ -771,10 +771,7 @@ export default function Home() {
             </a>
             <a href={links.github} target="_blank" rel="noopener noreferrer" className={`underline underline-offset-4 hover:text-white ${focusDark}`}>
               GitHub
-            </a>
-            <a href={links.medium} target="_blank" rel="noopener noreferrer" className={`underline underline-offset-4 hover:text-white ${focusDark}`}>
-              Medium
-            </a>
+            </a>            
           </div>
         </div>
         <div className="border-t border-slate-800">
